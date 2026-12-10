@@ -1,9 +1,8 @@
 #### `hello there!`
 
-My little space for code, mathematics, experiments, ideas, and the occasional rabbit hole into just about anything that intrigues me.
+My little corner of the internet for code, mathematics, experiments, ideas, and the occasional rabbit hole into just about anything that catches my attention.
 
-Fascinated by the structures behind computation, mathematics, the logic behind algorithms, the mathematics behind intelligent systems, and the engineering behind machines that interact with the physical world.
+I have a soft spot for mathematical puzzles, elegant algorithms, strange properties of numbers, and figuring out what is actually happening under the hood. One minute it is number theory or linear algebra; the next, neural networks, machine learning, robots, web architecture or some obscure programming concept that somehow turned into a three-hour investigation.
 
-Some things are built to solve problems. Others are built simply to understand how they work.
-
+I find the connections between mathematics, computation and the physical world particularly interesting. There is always another abstraction to understand, another problem to untangle, or another idea worth trying to implement.
 
