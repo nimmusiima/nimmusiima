@@ -1,4 +1,4 @@
-# `hello there!`
+#### `hello there!`
 
 My little space for code, mathematics, experiments, ideas, and the occasional rabbit hole into just about anything that intrigues me.
 
@@ -6,4 +6,4 @@ Fascinated by the structures behind computation, mathematics, the logic behind a
 
 Some things are built to solve problems. Others are built simply to understand how they work.
 
-`while (there_are_questions) { investigate(); }`
+
